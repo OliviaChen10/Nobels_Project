@@ -30,5 +30,5 @@ def search_nobel(year, category):
             return sorted_surnames
 
 
-# result = search_nobel("2023", "physics")
-# print(result)
+result = search_nobel("2023", "physics")
+print(result)
